@@ -1,0 +1,134 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f7f8fa;
+}
+
+.navbar {
+  background: #d62828;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  color: white;
+}
+
+.logo {
+  height: 40px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.nav-links li {
+  cursor: pointer;
+}
+
+.blood-btn {
+  background-color: #f77f00;
+  border: none;
+  padding: 10px 15px;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.quick-facts {
+  background-color: #ffe8d6;
+  padding: 10px;
+  text-align: center;
+}
+
+.chatbot {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+
+.chat-btn {
+  background-color: #264653;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.chat-options {
+  display: none;
+  position: absolute;
+  bottom: 60px;
+  right: 0;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.chat-options button {
+  display: block;
+  margin-bottom: 5px;
+  padding: 6px 12px;
+  background: #e63946;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.stats {
+  padding: 20px;
+  text-align: center;
+}
+
+.bar-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.bar {
+  width: 100px;
+  background-color: #0077b6;
+  color: white;
+  text-align: center;
+  padding-top: 5px;
+  border-radius: 5px 5px 0 0;
+}
+
+.info-section {
+  padding: 20px;
+  background: #edf6f9;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+.req-donor {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  background: #fff;
+}
+
+.req, .donor {
+  width: 45%;
+  background: #ffcad4;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.req button, .donor button {
+  background-color: #6a4c93;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
